@@ -3,8 +3,8 @@
 
 <게임사진넣기>
 
-**Rungether** is the web game developed in JavaScript.
-It is a project conducted in subject **_Computer Graphics of department of Software of Gachon university._**
+**Rungether** is the web game developed in JavaScript.<br><br>
+It is a project conducted in subject **_Computer Graphics of department of Software of Gachon university._**<br>
 ***
 # Description
 
@@ -14,8 +14,8 @@ It is a project conducted in subject **_Computer Graphics of department of Softw
 ***
 # Installation
 
-**Rungether** is just basic HTML/CSS/JavaScript.<br>
-Clone this repository and then open 'display.html' in the browser.<br>
+**Rungether** is just basic HTML/CSS/JavaScript.<br><br>
+Clone this repository and then open 'display.html' in the browser.<br><br>
 If you want to play the game with background music, you should open 'display.html' through Web Server.
 ***
 # Demo Video Link
