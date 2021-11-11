@@ -3,7 +3,7 @@
 
 <게임사진넣기>
 
-**Rungether** is the web game developed in JavaScript.<br><br>
+**### Rungether** is the web game developed in JavaScript.<br><br>
 It is a project conducted in subject **_Computer Graphics of department of Software of Gachon university._**<br>
 ***
 # Description
