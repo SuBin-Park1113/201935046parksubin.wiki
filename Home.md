@@ -10,5 +10,5 @@ It is a project conducted in subject **_Computer Graphics of department of Softw
 - 임채윤 lcu1027@gmail.com  
 - 채정인 ksh06293@naver.com
 ***
-## Schedule
+# Schedule
 
