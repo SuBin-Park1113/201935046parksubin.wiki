@@ -22,6 +22,8 @@ If you want to play the game with background music, you should open 'display.htm
 
 <데모링크>
 ***
+# Implementation
+***
 # Member Information
 
 - 최형인 llodhigh@gmail.com
