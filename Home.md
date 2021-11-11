@@ -11,8 +11,8 @@ It is a project conducted in subject **_Computer Graphics of department of Softw
 ***
 # Setup/Installation Requirements
 
-**Rungether** is just basic HTML/CSS/JavaScript.
-Clone this repository and then open 'display.html' in the browser.
+**Rungether** is just basic HTML/CSS/JavaScript.<br>
+Clone this repository and then open 'display.html' in the browser.<br>
 If you want to play the game with background music, you should open 'display.html' through Web Server.
 ***
 # Demo Video Link
