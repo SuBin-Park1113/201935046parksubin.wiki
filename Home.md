@@ -3,7 +3,7 @@
 
 It is a project conducted in subject **_Computer Graphics of department of Software of Gachon university._**
 ***
-## Member Information
+# Member Information
 
 - 최형인 llodhigh@gmail.com
 - 박수빈 wlqkr23_@naver.com
