@@ -30,6 +30,4 @@ If you want to play the game with background music, you should open 'display.htm
 - 박수빈 wlqkr23_@naver.com
 - 임채윤 lcu1027@gmail.com  
 - 채정인 ksh06293@naver.com
-***
-# Schedule
 
