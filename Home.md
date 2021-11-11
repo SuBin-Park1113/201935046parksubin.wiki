@@ -10,9 +10,7 @@ It is a project conducted in subject **_Computer Graphics of department of Softw
 
 **Rungether** is the running game.<br><br>
 Player should avoid obstacles while running and do not fall off the lane.<br><br>
-The longer the running time, the higher the score, so player can compete for the score.<br><br>
-
-
+The longer the running time, the higher the score, so player can compete for the score.
 ***
 # Features
 
