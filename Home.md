@@ -10,7 +10,7 @@ It is a project conducted in subject **_Computer Graphics of department of Softw
 
 
 ***
-# Specifications
+# Features
 ***
 # Installation
 
