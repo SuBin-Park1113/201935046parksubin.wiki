@@ -25,6 +25,7 @@ If you want to play the game with background music, you should open 'display.htm
 # Implementation
 ***
 # Member Information
+Team C
 
 - 최형인 llodhigh@gmail.com
 - 박수빈 wlqkr23_@naver.com
