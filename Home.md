@@ -3,6 +3,20 @@
 
 It is a project conducted in subject **_Computer Graphics of department of Software of Gachon university._**
 ***
+# Description
+
+
+***
+# Specifications
+***
+# Setup/Installation Requirements
+
+**Rungether** is just basic HTML/CSS/JavaScript.
+Clone this repository and then open 'display.html' in the browser.
+If you want to play the game with background music, you should open 'display.html' through Web Server.
+***
+# Demo Video Link
+***
 # Member Information
 
 - 최형인 llodhigh@gmail.com
