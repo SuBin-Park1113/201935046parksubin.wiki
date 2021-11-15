@@ -14,5 +14,4 @@ from sklearn.ensemble import RandomForestRegressor, RandomForestClassifier<br>
 from IPython.display import display<br>
 from sklearn import metrics<br>
 ```
-
-`
+#### 데이터 과학은 소프트웨어 공학이 아닙니다. PEP 8을 따르지 않는 코드 및 `import *` 와 같은 것들 것 보게 될 테지만 당분간은 그렇게 하십시오. 우리가 지금 하고 있는 것은 모델을 프로토타이핑 하는 것이며 프로토타이핑 모델에는 어디에서도 배울 수 없는 남다른 모범 사례들이 있습니다. 핵심은 매우 상호적이고 반복적인 무언가를 할 수 있다는 것입니다. 주피터 노트북은 이를 쉽게 만들어줍니다. 만약 `display`가 무엇인지 궁금하다면 다음 세가지 중 하나를 하십시오.
