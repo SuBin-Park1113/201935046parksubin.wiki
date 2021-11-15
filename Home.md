@@ -28,10 +28,8 @@ Kaggle 대회에 참가하면 해당 모델의 해당 종류의 데이터를 다
 1. 컴퓨터에 다운로드하고 AWS로 `scp`하세요.
 2. [[17:32]](https://www.youtube.com/watch?t=17m32s&v=CzdWqFTmn0Y&feature=youtu.be) Firefox에서 `ctrl + shift + I` 키를 눌러 웹 개발자 도구를 실행시킵니다. `Network` 탭으로 이동하여 `Download` 버튼을 클릭하고 대화상자를 빠져나갑니다. 그러면 네트워크 연결이 표시됩니다. 그 후 마우스 오른쪽을 클릭하고 `Copy as cURL`을 선택합니다. 명령을 붙여넣고 끝에 `-o bulldozer.zip`을 추가합니다.<br><br>
 
-### 데이터 알아보기
+#### 데이터 알아보기
 
-### 구조적 데이터(Structured data): 
-식별자, 날짜, 크기 등 다양한 유형의 항목을 나타내는 컬럼입니다.
+구조적 데이터(Structured data): 식별자, 날짜, 크기 등 다양한 유형의 항목을 나타내는 컬럼입니다.
 
-### 비구조적 데이터(Unstructured data): 
-`pandas`는 `pd'로 import된 구조적 데이터로 작업할 때 가장 중요한 라이브러리입니다.
+비구조적 데이터(Unstructured data): `pandas`는 `pd'로 import된 구조적 데이터로 작업할 때 가장 중요한 라이브러리입니다.
