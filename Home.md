@@ -1,36 +1,14 @@
+#랜덤포레스트
 ***
-# Rungether
-
-<게임사진넣기>
-
-**### Rungether** is the web game developed in JavaScript.<br><br>
-It is a project conducted in subject **_Computer Graphics of department of Software of Gachon university._**<br>
+##불도저를 위한 지침서
 ***
-# Description
 
-**Rungether** is the running game.<br><br>
-Player should avoid obstacles while running and do not fall off the lane.<br><br>
-The longer the running time, the higher the score, so player can compete for the score.
-***
-# Features
-
-***
-# Installation
-
-**Rungether** is just basic HTML/CSS/JavaScript.<br><br>
-Clone this repository and then open 'display.html' in the browser.<br><br>
-If you want to play the game with background music, you should open 'display.html' through Web Server.
-***
-# Demo Video Link
-
-<데모링크>
-***
-# Implementation
-***
-# Member Information
-Team C
-
-- 최형인 llodhigh@gmail.com
-- 박수빈 wlqkr23_@naver.com
-- 임채윤 lcu1027@gmail.com  
-- 채정인 ksh06293@naver.com
+`%load_ext autoreload
+%autoreload 2
+%matplotlib inline
+from fastai.imports import *
+from fastai.structured import *
+from pandas_summary import DataFrameSummary
+from sklearn.ensemble import RandomForestRegressor, RandomForestClassifier
+from IPython.display import display
+from sklearn import metrics`
